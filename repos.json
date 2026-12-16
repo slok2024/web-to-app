@@ -2,7 +2,7 @@
   {
     "name": "WebToApp",
     "description": "Turn any website into an installable app across iOS, Android, Windows, macOS and Linux, and generate a sharing link.",
-    "stargazers_count": 217,
+    "stargazers_count": 218,
     "forks_count": 50,
     "language": "Python",
     "pushed_at": "2026-12-15T07:19:41Z",
@@ -39,7 +39,7 @@
     "name": "qsyy",
     "description": "汽水音乐第三方 Web 播放器 · 全端可用 · 本地缓存直读 / 在线播放 / 逐字歌词 / 音效 / 下载",
     "stargazers_count": 27,
-    "forks_count": 1,
+    "forks_count": 2,
     "language": "JavaScript",
     "pushed_at": "2026-12-13T11:33:39Z",
     "html_url": "https://github.com/shiaho777/qsyy"
@@ -122,7 +122,7 @@
     "stargazers_count": 4,
     "forks_count": 0,
     "language": "Kotlin",
-    "pushed_at": "2026-12-16T03:50:10Z",
+    "pushed_at": "2026-12-16T07:21:37Z",
     "html_url": "https://github.com/shiaho777/ailiaili"
   },
   {
