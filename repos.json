@@ -2,7 +2,7 @@
   {
     "name": "WebToApp",
     "description": "Turn any website into an installable app across iOS, Android, Windows, macOS and Linux, and generate a sharing link.",
-    "stargazers_count": 224,
+    "stargazers_count": 226,
     "forks_count": 51,
     "language": "Python",
     "pushed_at": "2026-12-15T07:19:41Z",
@@ -39,7 +39,7 @@
     "name": "qsyy",
     "description": "汽水音乐第三方 Web 播放器 · 全端可用 · 本地缓存直读 / 在线播放 / 逐字歌词 / 音效 / 下载",
     "stargazers_count": 27,
-    "forks_count": 2,
+    "forks_count": 3,
     "language": "JavaScript",
     "pushed_at": "2026-12-13T11:33:39Z",
     "html_url": "https://github.com/shiaho777/qsyy"
@@ -131,7 +131,7 @@
     "stargazers_count": 4,
     "forks_count": 0,
     "language": "Swift",
-    "pushed_at": "2026-12-20T04:01:44Z",
+    "pushed_at": "2026-12-20T06:13:53Z",
     "html_url": "https://github.com/shiaho777/MacBottle"
   },
   {
@@ -189,6 +189,15 @@
     "html_url": "https://github.com/shiaho777/my-skill"
   },
   {
+    "name": "android-linux-runtime",
+    "description": "A rootless ARM64 Alpine VM and SDK for Android",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "language": "Java",
+    "pushed_at": "2026-11-26T17:38:32Z",
+    "html_url": "https://github.com/shiaho777/android-linux-runtime"
+  },
+  {
     "name": "vaultx",
     "description": "VaultX — local-only encrypted vault for Android (Argon2id + Tink Streaming AEAD + Compose)",
     "stargazers_count": 2,
@@ -214,15 +223,6 @@
     "language": null,
     "pushed_at": "2026-08-19T02:15:54Z",
     "html_url": "https://github.com/shiaho777/zcode-exports"
-  },
-  {
-    "name": "android-linux-runtime",
-    "description": "A rootless ARM64 Alpine VM and SDK for Android",
-    "stargazers_count": 1,
-    "forks_count": 0,
-    "language": "Java",
-    "pushed_at": "2026-11-26T17:38:32Z",
-    "html_url": "https://github.com/shiaho777/android-linux-runtime"
   },
   {
     "name": "float-web",
