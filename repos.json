@@ -2,7 +2,7 @@
   {
     "name": "WebToApp",
     "description": "Turn any website into an installable app across iOS, Android, Windows, macOS and Linux, and generate a sharing link.",
-    "stargazers_count": 226,
+    "stargazers_count": 230,
     "forks_count": 51,
     "language": "Python",
     "pushed_at": "2026-12-15T07:19:41Z",
@@ -10,7 +10,7 @@
   },
   {
     "name": "LogSleuth",
-    "description": "Root-free Android logcat viewer & embeddable zero-permission logging SDK",
+    "description": "A modern, powerful and intuitive Android log viewer",
     "stargazers_count": 50,
     "forks_count": 5,
     "language": "Kotlin",
@@ -50,7 +50,7 @@
     "stargazers_count": 17,
     "forks_count": 9,
     "language": "Kotlin",
-    "pushed_at": "2026-12-01T11:45:34Z",
+    "pushed_at": "2026-12-21T04:15:34Z",
     "html_url": "https://github.com/shiaho777/andmx"
   },
   {
@@ -65,7 +65,7 @@
   {
     "name": "WebViewIDE",
     "description": "On-device IDE for HTML, CSS, and JavaScript. Preview in the system WebView and package a signed APK. No root.",
-    "stargazers_count": 15,
+    "stargazers_count": 16,
     "forks_count": 4,
     "language": "Kotlin",
     "pushed_at": "2026-12-11T01:23:22Z",
@@ -135,6 +135,15 @@
     "html_url": "https://github.com/shiaho777/MacBottle"
   },
   {
+    "name": "android-linux-runtime",
+    "description": "A rootless ARM64 Alpine VM and SDK for Android",
+    "stargazers_count": 4,
+    "forks_count": 0,
+    "language": "Java",
+    "pushed_at": "2026-11-26T17:38:32Z",
+    "html_url": "https://github.com/shiaho777/android-linux-runtime"
+  },
+  {
     "name": "memx",
     "description": "MemX — ~100× lower LLM memory on Apple, original precision. Stable planes: ~9× phys · ~100× engine · ~300× vessel capability (bitexact).",
     "stargazers_count": 4,
@@ -187,15 +196,6 @@
     "language": "Python",
     "pushed_at": "2026-12-14T07:13:44Z",
     "html_url": "https://github.com/shiaho777/my-skill"
-  },
-  {
-    "name": "android-linux-runtime",
-    "description": "A rootless ARM64 Alpine VM and SDK for Android",
-    "stargazers_count": 2,
-    "forks_count": 0,
-    "language": "Java",
-    "pushed_at": "2026-11-26T17:38:32Z",
-    "html_url": "https://github.com/shiaho777/android-linux-runtime"
   },
   {
     "name": "vaultx",
